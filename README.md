@@ -1,0 +1,1 @@
+# covid-smp_plugin
